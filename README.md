@@ -6,3 +6,6 @@ Repo to show an empty example of the issue https://github.com/dotnet/aspnetcore/
 4. Restart the 2 projects
 5. The dotnet 9 project restarts
 6. The dotnet 10 project does not restart
+
+https://github.com/user-attachments/assets/37192a1e-4f30-4f5e-a9f1-777e65722bc1
+
