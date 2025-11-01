@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../BlazorServerReconnectIssue64228.AppHost/BlazorServerReconnectIssue64228.AppHost.csproj" />
+  <Project Path="../BlazorServerReconnectIssue64228.ServiceDefaults/BlazorServerReconnectIssue64228.ServiceDefaults.csproj" />
+  <Project Path="BlazorServer/BlazorServer.csproj" />
+  <Project Path="BlazorServer10/BlazorServer10.csproj" />
+</Solution>
